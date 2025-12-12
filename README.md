@@ -1,4 +1,3 @@
-
 # Open Problems - Multimodal Single-Cell Integration
 
 In this project, we developed and systematically evaluated several machine learning models—including Multi-Layer Perceptron (MLP), LightGBM, and TabTransformer—for analyzing patterns and predicting gene expression and protein levels from single-cell multimodal data (Multiome and CITE-seq datasets). This work was carried out for the Kaggle competition: **Open Problems - Multimodal Single-Cell Integration**.
